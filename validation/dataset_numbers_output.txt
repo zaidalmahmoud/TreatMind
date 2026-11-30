@@ -1,0 +1,161 @@
+Disorders: 30
+Treatment profiles: 300
+Distinct treatments: 146 (134 single treatments + 12 combinations)
+  raw distinct names: 162; merged naming variants: Individual Cognitive Behavioral Therapy -> Cognitive Behavioral Therapy, Exercise Interventions -> Exercise, Mindfulness-Based Interventions -> Mindfulness, Guanfacine Extended-Release -> Guanfacine
+Profiles with an SMD: 229; without: 71
+Drugs.com user ratings: 102 (access date: 11/24/2026)
+Profiles with an FDA application number: 79
+Fields per treatment block (wide file): 36; wide file: 30 rows x 366 columns; long file: 300 rows x 42 columns
+
+Distinct treatments:
+  1: Acamprosate
+  2: Acceptance and Commitment Therapy
+  3: Adderall
+  4: Alprazolam
+  5: Amitriptyline
+  6: Applied Relaxation
+  7: Aripiprazole
+  8: Art
+  9: Atomoxetine
+ 10: Baclofen
+ 11: Behavior-based Educational Programming
+ 12: Behavioral Activation
+ 13: Behavioral Couples Therapy and Cognitive Behavioral Therapy  [combination]
+ 14: Behavioral Parent Training
+ 15: Behavioral Support
+ 16: Behavioral Therapy
+ 17: Brexpiprazole
+ 18: Buprenorphine
+ 19: Bupropion
+ 20: Buspirone
+ 21: Cannabidiol
+ 22: Carbamazepine
+ 23: Case Management
+ 24: Citalopram
+ 25: Clomipramine
+ 26: Clonazepam
+ 27: Clonidine
+ 28: Clozapine
+ 29: Cognitive Analytic Therapy
+ 30: Cognitive Behavioral Therapy
+ 31: Cognitive Behavioral Therapy and Gradual Tapering  [combination]
+ 32: Cognitive Behavioral Therapy for Insomnia and Gradual Tapering  [combination]
+ 33: Cognitive Behavioral Therapy/Education
+ 34: Cognitive Processing Therapy
+ 35: Cognitive Therapy
+ 36: Computer-based self-help programs
+ 37: Contingency Management
+ 38: Contingency Management and Cognitive Behavioral Therapy  [combination]
+ 39: Contingency Management and Community Reinforcement Approach  [combination]
+ 40: Craving Behavioral Intervention
+ 41: D-cycloserine and Exposure Therapy  [combination]
+ 42: Dialectical Behavior Therapy
+ 43: Disulfiram
+ 44: Divalproex Sodium
+ 45: Duloxetine
+ 46: Ecotherapy
+ 47: Electroconvulsive Therapy
+ 48: Emotion-focused coping
+ 49: Enhanced Cognitive Behavioral Therapy
+ 50: Escitalopram
+ 51: Exercise
+ 52: Exposure Therapy
+ 53: Exposure Therapy and Cognitive Therapy  [combination]
+ 54: Eye Movement Desensitization and Reprocessing
+ 55: FAAH Inhibitor PF-04457845
+ 56: Family Therapy
+ 57: Flumazenil
+ 58: Fluoxetine
+ 59: Fluvoxamine
+ 60: Gabapentin
+ 61: Glucocorticoids and Exposure Therapy  [combination]
+ 62: Gradual Dose Reduction
+ 63: Grief-Focused Cognitive Behavioral Therapy
+ 64: Group Cognitive Behavioral Therapy
+ 65: Group Therapy
+ 66: Guanfacine
+ 67: Guided Self-help Cognitive Behavioral Therapy
+ 68: Haloperidol
+ 69: Heroin-Assisted Treatment
+ 70: Hypnotherapy
+ 71: IN Esketamine
+ 72: IV Ketamine
+ 73: Imipramine
+ 74: Internet-Delivered Cognitive Behavioral Therapy with Therapist Support
+ 75: Interpersonal Therapy
+ 76: Lamotrigine
+ 77: Lisdexamfetamine
+ 78: Lithium
+ 79: Lofexidine
+ 80: Lurasidone
+ 81: Meaning-Focused Coping
+ 82: Meditation
+ 83: Melatonin
+ 84: Mentalization-Based Treatment
+ 85: Methadone
+ 86: Methylene Blue and Exposure Therapy  [combination]
+ 87: Methylphenidate
+ 88: Midazolam
+ 89: Mindfulness
+ 90: Mirtazapine
+ 91: Modafinil
+ 92: Mode Deactivation Therapy
+ 93: Motivational Interviewing
+ 94: Multidimensional Family Therapy
+ 95: N-Acetylcysteine
+ 96: Nabilone
+ 97: Nabiximols
+ 98: Nalmefene
+ 99: Naltrexone
+100: Naltrexone and Bupropion  [combination]
+101: Naturalistic Developmental Behavioral Interventions
+102: Nicotine Gum
+103: Nicotine Patches
+104: Olanzapine
+105: Olanzapine and Fluoxetine  [combination]
+106: One-Session Exposure-Based CBT
+107: Oxazepam
+108: Oxytocin
+109: Paliperidone
+110: Parent Training
+111: Paroxetine
+112: Phase-Based Trauma-Focused Therapy
+113: Phenelzine
+114: Phenytoin
+115: Physical Activity
+116: Prazosin
+117: Pregabalin
+118: Prescription Psychostimulants
+119: Problem-focused coping
+120: Prolonged Grief Disorder Therapy
+121: Propranolol and Exposure Therapy  [combination]
+122: Psychodynamic Therapy
+123: Psychoeducation
+124: Quetiapine
+125: Relaxation Training
+126: Repetitive Transcranial Magnetic Stimulation
+127: Risperidone
+128: Schema Therapy
+129: Sertraline
+130: Slow-Release Oral Morphine
+131: Social Skills Training
+132: Solution-Focused Therapy
+133: Supportive Therapy
+134: Third Wave Cognitive Behavioral Therapy
+135: Topiramate
+136: Tramadol
+137: Transcranial Direct Current Stimulation
+138: Transcranial Magnetic Stimulation
+139: Transference-Focused Psychotherapy
+140: Trauma-focused Cognitive Behavioral Therapy
+141: Varenicline
+142: Venlafaxine
+143: Viloxazine Extended-Release
+144: Virtual Reality Exposure Therapy
+145: Virtual Reality Therapy
+146: Xanomeline-Trospium
+
+A. Record as retrieved (RAG unit)
+  profiles: 300; median 334.5; mean 330.0; IQR 285.25-382.25; range 122-653
+B. V1 rule (values only)
+  profiles: 300; median 343.5; mean 339.4; IQR 281.75-403.5; range 116-678

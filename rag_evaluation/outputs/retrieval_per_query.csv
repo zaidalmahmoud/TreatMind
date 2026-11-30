@@ -1,0 +1,421 @@
+qid,group,retriever,MRR,Recall@1,Recall@5,Recall@10
+Q001,single-record,bm25,0.5,0.0,1.0,1.0
+Q001,single-record,dense,1.0,1.0,1.0,1.0
+Q001,single-record,hybrid,1.0,1.0,1.0,1.0
+Q002,single-record,bm25,1.0,1.0,1.0,1.0
+Q002,single-record,dense,1.0,1.0,1.0,1.0
+Q002,single-record,hybrid,1.0,1.0,1.0,1.0
+Q003,single-record,bm25,1.0,1.0,1.0,1.0
+Q003,single-record,dense,1.0,1.0,1.0,1.0
+Q003,single-record,hybrid,1.0,1.0,1.0,1.0
+Q004,single-record,bm25,1.0,1.0,1.0,1.0
+Q004,single-record,dense,1.0,1.0,1.0,1.0
+Q004,single-record,hybrid,1.0,1.0,1.0,1.0
+Q005,single-record,bm25,1.0,1.0,1.0,1.0
+Q005,single-record,dense,1.0,1.0,1.0,1.0
+Q005,single-record,hybrid,1.0,1.0,1.0,1.0
+Q006,single-record,bm25,1.0,1.0,1.0,1.0
+Q006,single-record,dense,1.0,1.0,1.0,1.0
+Q006,single-record,hybrid,1.0,1.0,1.0,1.0
+Q007,single-record,bm25,1.0,1.0,1.0,1.0
+Q007,single-record,dense,1.0,1.0,1.0,1.0
+Q007,single-record,hybrid,1.0,1.0,1.0,1.0
+Q008,single-record,bm25,0.5,0.0,1.0,1.0
+Q008,single-record,dense,1.0,1.0,1.0,1.0
+Q008,single-record,hybrid,1.0,1.0,1.0,1.0
+Q009,single-record,bm25,0.5,0.0,1.0,1.0
+Q009,single-record,dense,1.0,1.0,1.0,1.0
+Q009,single-record,hybrid,1.0,1.0,1.0,1.0
+Q010,single-record,bm25,1.0,1.0,1.0,1.0
+Q010,single-record,dense,1.0,1.0,1.0,1.0
+Q010,single-record,hybrid,1.0,1.0,1.0,1.0
+Q011,single-record,bm25,1.0,1.0,1.0,1.0
+Q011,single-record,dense,1.0,1.0,1.0,1.0
+Q011,single-record,hybrid,1.0,1.0,1.0,1.0
+Q012,single-record,bm25,1.0,1.0,1.0,1.0
+Q012,single-record,dense,1.0,1.0,1.0,1.0
+Q012,single-record,hybrid,1.0,1.0,1.0,1.0
+Q013,single-record,bm25,0.0,0.0,0.0,0.0
+Q013,single-record,dense,1.0,1.0,1.0,1.0
+Q013,single-record,hybrid,0.2,0.0,1.0,1.0
+Q014,single-record,bm25,1.0,1.0,1.0,1.0
+Q014,single-record,dense,1.0,1.0,1.0,1.0
+Q014,single-record,hybrid,1.0,1.0,1.0,1.0
+Q015,single-record,bm25,0.3333333333333333,0.0,1.0,1.0
+Q015,single-record,dense,1.0,1.0,1.0,1.0
+Q015,single-record,hybrid,1.0,1.0,1.0,1.0
+Q016,single-record,bm25,0.0,0.0,0.0,0.0
+Q016,single-record,dense,1.0,1.0,1.0,1.0
+Q016,single-record,hybrid,0.2,0.0,1.0,1.0
+Q017,single-record,bm25,1.0,1.0,1.0,1.0
+Q017,single-record,dense,1.0,1.0,1.0,1.0
+Q017,single-record,hybrid,1.0,1.0,1.0,1.0
+Q018,single-record,bm25,1.0,1.0,1.0,1.0
+Q018,single-record,dense,1.0,1.0,1.0,1.0
+Q018,single-record,hybrid,1.0,1.0,1.0,1.0
+Q019,single-record,bm25,1.0,1.0,1.0,1.0
+Q019,single-record,dense,1.0,1.0,1.0,1.0
+Q019,single-record,hybrid,1.0,1.0,1.0,1.0
+Q020,single-record,bm25,0.5,0.0,1.0,1.0
+Q020,single-record,dense,1.0,1.0,1.0,1.0
+Q020,single-record,hybrid,1.0,1.0,1.0,1.0
+Q021,single-record,bm25,1.0,1.0,1.0,1.0
+Q021,single-record,dense,1.0,1.0,1.0,1.0
+Q021,single-record,hybrid,1.0,1.0,1.0,1.0
+Q022,single-record,bm25,1.0,1.0,1.0,1.0
+Q022,single-record,dense,1.0,1.0,1.0,1.0
+Q022,single-record,hybrid,1.0,1.0,1.0,1.0
+Q023,single-record,bm25,0.5,0.0,1.0,1.0
+Q023,single-record,dense,1.0,1.0,1.0,1.0
+Q023,single-record,hybrid,1.0,1.0,1.0,1.0
+Q024,single-record,bm25,1.0,1.0,1.0,1.0
+Q024,single-record,dense,1.0,1.0,1.0,1.0
+Q024,single-record,hybrid,1.0,1.0,1.0,1.0
+Q025,single-record,bm25,1.0,1.0,1.0,1.0
+Q025,single-record,dense,1.0,1.0,1.0,1.0
+Q025,single-record,hybrid,1.0,1.0,1.0,1.0
+Q026,single-record,bm25,0.3333333333333333,0.0,1.0,1.0
+Q026,single-record,dense,1.0,1.0,1.0,1.0
+Q026,single-record,hybrid,1.0,1.0,1.0,1.0
+Q027,single-record,bm25,1.0,1.0,1.0,1.0
+Q027,single-record,dense,1.0,1.0,1.0,1.0
+Q027,single-record,hybrid,1.0,1.0,1.0,1.0
+Q028,single-record,bm25,0.5,0.0,1.0,1.0
+Q028,single-record,dense,1.0,1.0,1.0,1.0
+Q028,single-record,hybrid,1.0,1.0,1.0,1.0
+Q029,single-record,bm25,1.0,1.0,1.0,1.0
+Q029,single-record,dense,1.0,1.0,1.0,1.0
+Q029,single-record,hybrid,1.0,1.0,1.0,1.0
+Q030,single-record,bm25,1.0,1.0,1.0,1.0
+Q030,single-record,dense,1.0,1.0,1.0,1.0
+Q030,single-record,hybrid,1.0,1.0,1.0,1.0
+Q031,single-record,bm25,0.3333333333333333,0.0,1.0,1.0
+Q031,single-record,dense,1.0,1.0,1.0,1.0
+Q031,single-record,hybrid,1.0,1.0,1.0,1.0
+Q032,single-record,bm25,0.5,0.0,1.0,1.0
+Q032,single-record,dense,1.0,1.0,1.0,1.0
+Q032,single-record,hybrid,1.0,1.0,1.0,1.0
+Q033,single-record,bm25,0.5,0.0,1.0,1.0
+Q033,single-record,dense,1.0,1.0,1.0,1.0
+Q033,single-record,hybrid,1.0,1.0,1.0,1.0
+Q034,single-record,bm25,1.0,1.0,1.0,1.0
+Q034,single-record,dense,1.0,1.0,1.0,1.0
+Q034,single-record,hybrid,1.0,1.0,1.0,1.0
+Q035,single-record,bm25,1.0,1.0,1.0,1.0
+Q035,single-record,dense,0.5,0.0,1.0,1.0
+Q035,single-record,hybrid,1.0,1.0,1.0,1.0
+Q036,single-record,bm25,1.0,1.0,1.0,1.0
+Q036,single-record,dense,1.0,1.0,1.0,1.0
+Q036,single-record,hybrid,1.0,1.0,1.0,1.0
+Q037,single-record,bm25,1.0,1.0,1.0,1.0
+Q037,single-record,dense,1.0,1.0,1.0,1.0
+Q037,single-record,hybrid,1.0,1.0,1.0,1.0
+Q038,single-record,bm25,1.0,1.0,1.0,1.0
+Q038,single-record,dense,1.0,1.0,1.0,1.0
+Q038,single-record,hybrid,1.0,1.0,1.0,1.0
+Q039,single-record,bm25,0.125,0.0,0.0,1.0
+Q039,single-record,dense,1.0,1.0,1.0,1.0
+Q039,single-record,hybrid,0.5,0.0,1.0,1.0
+Q040,single-record,bm25,1.0,1.0,1.0,1.0
+Q040,single-record,dense,1.0,1.0,1.0,1.0
+Q040,single-record,hybrid,1.0,1.0,1.0,1.0
+Q041,single-record,bm25,0.1,0.0,0.0,1.0
+Q041,single-record,dense,1.0,1.0,1.0,1.0
+Q041,single-record,hybrid,0.5,0.0,1.0,1.0
+Q042,single-record,bm25,1.0,1.0,1.0,1.0
+Q042,single-record,dense,1.0,1.0,1.0,1.0
+Q042,single-record,hybrid,1.0,1.0,1.0,1.0
+Q043,single-record,bm25,1.0,1.0,1.0,1.0
+Q043,single-record,dense,1.0,1.0,1.0,1.0
+Q043,single-record,hybrid,1.0,1.0,1.0,1.0
+Q044,single-record,bm25,0.5,0.0,1.0,1.0
+Q044,single-record,dense,1.0,1.0,1.0,1.0
+Q044,single-record,hybrid,1.0,1.0,1.0,1.0
+Q045,single-record,bm25,1.0,1.0,1.0,1.0
+Q045,single-record,dense,1.0,1.0,1.0,1.0
+Q045,single-record,hybrid,1.0,1.0,1.0,1.0
+Q046,single-record,bm25,0.5,0.0,1.0,1.0
+Q046,single-record,dense,1.0,1.0,1.0,1.0
+Q046,single-record,hybrid,1.0,1.0,1.0,1.0
+Q047,single-record,bm25,1.0,1.0,1.0,1.0
+Q047,single-record,dense,1.0,1.0,1.0,1.0
+Q047,single-record,hybrid,1.0,1.0,1.0,1.0
+Q048,single-record,bm25,1.0,1.0,1.0,1.0
+Q048,single-record,dense,0.5,0.0,1.0,1.0
+Q048,single-record,hybrid,1.0,1.0,1.0,1.0
+Q049,single-record,bm25,1.0,1.0,1.0,1.0
+Q049,single-record,dense,1.0,1.0,1.0,1.0
+Q049,single-record,hybrid,1.0,1.0,1.0,1.0
+Q050,single-record,bm25,1.0,1.0,1.0,1.0
+Q050,single-record,dense,1.0,1.0,1.0,1.0
+Q050,single-record,hybrid,1.0,1.0,1.0,1.0
+Q051,single-record,bm25,1.0,1.0,1.0,1.0
+Q051,single-record,dense,1.0,1.0,1.0,1.0
+Q051,single-record,hybrid,1.0,1.0,1.0,1.0
+Q052,single-record,bm25,0.5,0.0,1.0,1.0
+Q052,single-record,dense,1.0,1.0,1.0,1.0
+Q052,single-record,hybrid,1.0,1.0,1.0,1.0
+Q053,single-record,bm25,1.0,1.0,1.0,1.0
+Q053,single-record,dense,1.0,1.0,1.0,1.0
+Q053,single-record,hybrid,1.0,1.0,1.0,1.0
+Q054,single-record,bm25,1.0,1.0,1.0,1.0
+Q054,single-record,dense,1.0,1.0,1.0,1.0
+Q054,single-record,hybrid,1.0,1.0,1.0,1.0
+Q055,single-record,bm25,1.0,1.0,1.0,1.0
+Q055,single-record,dense,1.0,1.0,1.0,1.0
+Q055,single-record,hybrid,1.0,1.0,1.0,1.0
+Q056,single-record,bm25,1.0,1.0,1.0,1.0
+Q056,single-record,dense,1.0,1.0,1.0,1.0
+Q056,single-record,hybrid,1.0,1.0,1.0,1.0
+Q057,single-record,bm25,1.0,1.0,1.0,1.0
+Q057,single-record,dense,1.0,1.0,1.0,1.0
+Q057,single-record,hybrid,1.0,1.0,1.0,1.0
+Q058,single-record,bm25,0.5,0.0,1.0,1.0
+Q058,single-record,dense,1.0,1.0,1.0,1.0
+Q058,single-record,hybrid,1.0,1.0,1.0,1.0
+Q059,single-record,bm25,0.5,0.0,1.0,1.0
+Q059,single-record,dense,1.0,1.0,1.0,1.0
+Q059,single-record,hybrid,1.0,1.0,1.0,1.0
+Q060,single-record,bm25,1.0,1.0,1.0,1.0
+Q060,single-record,dense,1.0,1.0,1.0,1.0
+Q060,single-record,hybrid,1.0,1.0,1.0,1.0
+Q061,single-record,bm25,1.0,1.0,1.0,1.0
+Q061,single-record,dense,1.0,1.0,1.0,1.0
+Q061,single-record,hybrid,1.0,1.0,1.0,1.0
+Q062,single-record,bm25,1.0,1.0,1.0,1.0
+Q062,single-record,dense,1.0,1.0,1.0,1.0
+Q062,single-record,hybrid,1.0,1.0,1.0,1.0
+Q063,single-record,bm25,1.0,1.0,1.0,1.0
+Q063,single-record,dense,1.0,1.0,1.0,1.0
+Q063,single-record,hybrid,1.0,1.0,1.0,1.0
+Q064,single-record,bm25,1.0,1.0,1.0,1.0
+Q064,single-record,dense,1.0,1.0,1.0,1.0
+Q064,single-record,hybrid,1.0,1.0,1.0,1.0
+Q065,single-record,bm25,1.0,1.0,1.0,1.0
+Q065,single-record,dense,1.0,1.0,1.0,1.0
+Q065,single-record,hybrid,1.0,1.0,1.0,1.0
+Q066,single-record,bm25,1.0,1.0,1.0,1.0
+Q066,single-record,dense,1.0,1.0,1.0,1.0
+Q066,single-record,hybrid,1.0,1.0,1.0,1.0
+Q067,single-record,bm25,1.0,1.0,1.0,1.0
+Q067,single-record,dense,1.0,1.0,1.0,1.0
+Q067,single-record,hybrid,1.0,1.0,1.0,1.0
+Q068,single-record,bm25,1.0,1.0,1.0,1.0
+Q068,single-record,dense,1.0,1.0,1.0,1.0
+Q068,single-record,hybrid,1.0,1.0,1.0,1.0
+Q069,single-record,bm25,0.3333333333333333,0.0,1.0,1.0
+Q069,single-record,dense,1.0,1.0,1.0,1.0
+Q069,single-record,hybrid,0.5,0.0,1.0,1.0
+Q070,single-record,bm25,1.0,1.0,1.0,1.0
+Q070,single-record,dense,1.0,1.0,1.0,1.0
+Q070,single-record,hybrid,1.0,1.0,1.0,1.0
+Q071,single-record,bm25,1.0,1.0,1.0,1.0
+Q071,single-record,dense,1.0,1.0,1.0,1.0
+Q071,single-record,hybrid,1.0,1.0,1.0,1.0
+Q072,single-record,bm25,1.0,1.0,1.0,1.0
+Q072,single-record,dense,1.0,1.0,1.0,1.0
+Q072,single-record,hybrid,1.0,1.0,1.0,1.0
+Q073,single-record,bm25,1.0,1.0,1.0,1.0
+Q073,single-record,dense,1.0,1.0,1.0,1.0
+Q073,single-record,hybrid,1.0,1.0,1.0,1.0
+Q074,single-record,bm25,1.0,1.0,1.0,1.0
+Q074,single-record,dense,1.0,1.0,1.0,1.0
+Q074,single-record,hybrid,1.0,1.0,1.0,1.0
+Q075,single-record,bm25,0.5,0.0,1.0,1.0
+Q075,single-record,dense,1.0,1.0,1.0,1.0
+Q075,single-record,hybrid,1.0,1.0,1.0,1.0
+Q076,single-record,bm25,1.0,1.0,1.0,1.0
+Q076,single-record,dense,1.0,1.0,1.0,1.0
+Q076,single-record,hybrid,1.0,1.0,1.0,1.0
+Q077,single-record,bm25,0.5,0.0,1.0,1.0
+Q077,single-record,dense,1.0,1.0,1.0,1.0
+Q077,single-record,hybrid,1.0,1.0,1.0,1.0
+Q078,single-record,bm25,1.0,1.0,1.0,1.0
+Q078,single-record,dense,1.0,1.0,1.0,1.0
+Q078,single-record,hybrid,1.0,1.0,1.0,1.0
+Q079,single-record,bm25,1.0,1.0,1.0,1.0
+Q079,single-record,dense,1.0,1.0,1.0,1.0
+Q079,single-record,hybrid,1.0,1.0,1.0,1.0
+Q080,single-record,bm25,1.0,1.0,1.0,1.0
+Q080,single-record,dense,1.0,1.0,1.0,1.0
+Q080,single-record,hybrid,1.0,1.0,1.0,1.0
+Q081,single-record,bm25,1.0,1.0,1.0,1.0
+Q081,single-record,dense,1.0,1.0,1.0,1.0
+Q081,single-record,hybrid,1.0,1.0,1.0,1.0
+Q082,single-record,bm25,0.5,0.0,1.0,1.0
+Q082,single-record,dense,1.0,1.0,1.0,1.0
+Q082,single-record,hybrid,1.0,1.0,1.0,1.0
+Q083,single-record,bm25,1.0,1.0,1.0,1.0
+Q083,single-record,dense,1.0,1.0,1.0,1.0
+Q083,single-record,hybrid,1.0,1.0,1.0,1.0
+Q084,single-record,bm25,0.3333333333333333,0.0,1.0,1.0
+Q084,single-record,dense,1.0,1.0,1.0,1.0
+Q084,single-record,hybrid,1.0,1.0,1.0,1.0
+Q085,single-record,bm25,1.0,1.0,1.0,1.0
+Q085,single-record,dense,1.0,1.0,1.0,1.0
+Q085,single-record,hybrid,1.0,1.0,1.0,1.0
+Q086,single-record,bm25,1.0,1.0,1.0,1.0
+Q086,single-record,dense,1.0,1.0,1.0,1.0
+Q086,single-record,hybrid,1.0,1.0,1.0,1.0
+Q087,single-record,bm25,1.0,1.0,1.0,1.0
+Q087,single-record,dense,1.0,1.0,1.0,1.0
+Q087,single-record,hybrid,1.0,1.0,1.0,1.0
+Q088,single-record,bm25,1.0,1.0,1.0,1.0
+Q088,single-record,dense,1.0,1.0,1.0,1.0
+Q088,single-record,hybrid,1.0,1.0,1.0,1.0
+Q089,single-record,bm25,1.0,1.0,1.0,1.0
+Q089,single-record,dense,1.0,1.0,1.0,1.0
+Q089,single-record,hybrid,1.0,1.0,1.0,1.0
+Q090,single-record,bm25,1.0,1.0,1.0,1.0
+Q090,single-record,dense,1.0,1.0,1.0,1.0
+Q090,single-record,hybrid,1.0,1.0,1.0,1.0
+Q091,single-record,bm25,1.0,1.0,1.0,1.0
+Q091,single-record,dense,1.0,1.0,1.0,1.0
+Q091,single-record,hybrid,1.0,1.0,1.0,1.0
+Q092,single-record,bm25,1.0,1.0,1.0,1.0
+Q092,single-record,dense,1.0,1.0,1.0,1.0
+Q092,single-record,hybrid,1.0,1.0,1.0,1.0
+Q093,single-record,bm25,1.0,1.0,1.0,1.0
+Q093,single-record,dense,1.0,1.0,1.0,1.0
+Q093,single-record,hybrid,1.0,1.0,1.0,1.0
+Q094,single-record,bm25,1.0,1.0,1.0,1.0
+Q094,single-record,dense,1.0,1.0,1.0,1.0
+Q094,single-record,hybrid,1.0,1.0,1.0,1.0
+Q095,single-record,bm25,1.0,1.0,1.0,1.0
+Q095,single-record,dense,1.0,1.0,1.0,1.0
+Q095,single-record,hybrid,1.0,1.0,1.0,1.0
+Q096,list (all 10 profiles of the disorder),bm25,0.1111111111111111,0.0,0.0,0.2
+Q096,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q096,list (all 10 profiles of the disorder),hybrid,0.5,0.0,0.3,0.7
+Q097,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.7
+Q097,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q097,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q098,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.2,0.2
+Q098,list (all 10 profiles of the disorder),dense,0.5,0.0,0.4,0.8
+Q098,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.3,0.6
+Q099,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.4,0.4
+Q099,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q099,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.8
+Q100,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.2,0.5
+Q100,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q100,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.8
+Q101,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.3,0.5
+Q101,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.7
+Q101,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.4,0.8
+Q102,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.8
+Q102,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q102,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q103,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.2,0.4
+Q103,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q103,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.4,0.7
+Q104,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,1.0
+Q104,list (all 10 profiles of the disorder),dense,1.0,0.1,0.4,0.7
+Q104,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q105,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.1,0.5
+Q105,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.7
+Q105,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.8
+Q106,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,1.0
+Q106,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.7
+Q106,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q107,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,1.0
+Q107,list (all 10 profiles of the disorder),dense,1.0,0.1,0.4,0.5
+Q107,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q108,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.2,0.5
+Q108,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q108,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q109,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.4,0.6
+Q109,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q109,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.8
+Q110,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.3,0.7
+Q110,list (all 10 profiles of the disorder),dense,1.0,0.1,0.4,0.9
+Q110,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q111,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.9
+Q111,list (all 10 profiles of the disorder),dense,1.0,0.1,0.4,0.7
+Q111,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q112,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.2,0.6
+Q112,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.9
+Q112,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q113,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.6
+Q113,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.7
+Q113,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.8
+Q114,list (all 10 profiles of the disorder),bm25,0.25,0.0,0.1,0.3
+Q114,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.9
+Q114,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q115,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.3,0.6
+Q115,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.6
+Q115,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.8
+Q116,list (all 10 profiles of the disorder),bm25,0.3333333333333333,0.0,0.2,0.6
+Q116,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q116,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q117,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.9
+Q117,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.7
+Q117,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q118,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.3,0.7
+Q118,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.7
+Q118,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q119,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,1.0
+Q119,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q119,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q120,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.9
+Q120,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,0.8
+Q120,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,0.9
+Q121,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.8
+Q121,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q121,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q122,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,1.0
+Q122,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q122,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q123,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,1.0
+Q123,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q123,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q124,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,1.0
+Q124,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q124,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q125,list (all 10 profiles of the disorder),bm25,1.0,0.1,0.5,0.9
+Q125,list (all 10 profiles of the disorder),dense,1.0,0.1,0.5,1.0
+Q125,list (all 10 profiles of the disorder),hybrid,1.0,0.1,0.5,1.0
+Q126,single-record,bm25,0.2,0.0,1.0,1.0
+Q126,single-record,dense,1.0,1.0,1.0,1.0
+Q126,single-record,hybrid,1.0,1.0,1.0,1.0
+Q127,single-record,bm25,1.0,1.0,1.0,1.0
+Q127,single-record,dense,1.0,1.0,1.0,1.0
+Q127,single-record,hybrid,1.0,1.0,1.0,1.0
+Q128,single-record,bm25,1.0,1.0,1.0,1.0
+Q128,single-record,dense,1.0,1.0,1.0,1.0
+Q128,single-record,hybrid,1.0,1.0,1.0,1.0
+Q129,single-record,bm25,1.0,1.0,1.0,1.0
+Q129,single-record,dense,1.0,1.0,1.0,1.0
+Q129,single-record,hybrid,1.0,1.0,1.0,1.0
+Q130,single-record,bm25,1.0,1.0,1.0,1.0
+Q130,single-record,dense,1.0,1.0,1.0,1.0
+Q130,single-record,hybrid,1.0,1.0,1.0,1.0
+Q131,single-record,bm25,1.0,1.0,1.0,1.0
+Q131,single-record,dense,1.0,1.0,1.0,1.0
+Q131,single-record,hybrid,1.0,1.0,1.0,1.0
+Q132,single-record,bm25,1.0,1.0,1.0,1.0
+Q132,single-record,dense,1.0,1.0,1.0,1.0
+Q132,single-record,hybrid,1.0,1.0,1.0,1.0
+Q133,single-record,bm25,1.0,1.0,1.0,1.0
+Q133,single-record,dense,1.0,1.0,1.0,1.0
+Q133,single-record,hybrid,1.0,1.0,1.0,1.0
+Q134,single-record,bm25,0.2,0.0,1.0,1.0
+Q134,single-record,dense,1.0,1.0,1.0,1.0
+Q134,single-record,hybrid,0.5,0.0,1.0,1.0
+Q135,single-record,bm25,0.5,0.0,1.0,1.0
+Q135,single-record,dense,1.0,1.0,1.0,1.0
+Q135,single-record,hybrid,1.0,1.0,1.0,1.0
+Q136,single-record,bm25,1.0,1.0,1.0,1.0
+Q136,single-record,dense,1.0,1.0,1.0,1.0
+Q136,single-record,hybrid,1.0,1.0,1.0,1.0
+Q137,single-record,bm25,0.5,0.0,1.0,1.0
+Q137,single-record,dense,1.0,1.0,1.0,1.0
+Q137,single-record,hybrid,1.0,1.0,1.0,1.0
+Q138,single-record,bm25,1.0,1.0,1.0,1.0
+Q138,single-record,dense,1.0,1.0,1.0,1.0
+Q138,single-record,hybrid,1.0,1.0,1.0,1.0
+Q139,single-record,bm25,1.0,1.0,1.0,1.0
+Q139,single-record,dense,1.0,1.0,1.0,1.0
+Q139,single-record,hybrid,1.0,1.0,1.0,1.0
+Q140,single-record,bm25,0.5,0.0,1.0,1.0
+Q140,single-record,dense,1.0,1.0,1.0,1.0
+Q140,single-record,hybrid,1.0,1.0,1.0,1.0

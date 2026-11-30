@@ -1,0 +1,7 @@
+group,retriever,Recall@1,Recall@5,Recall@10,MRR,n_queries
+list (all 10 profiles of the disorder),bm25,0.09,0.363,0.693,0.923,30
+list (all 10 profiles of the disorder),dense,0.097,0.483,0.82,0.983,30
+list (all 10 profiles of the disorder),hybrid,0.097,0.48,0.893,0.983,30
+single-record,bm25,0.727,0.964,0.982,0.834,110
+single-record,dense,0.982,1.0,1.0,0.991,110
+single-record,hybrid,0.945,1.0,1.0,0.967,110

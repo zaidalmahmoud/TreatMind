@@ -1,0 +1,401 @@
+Treatment_ID,item,printed,csv_value,match
+MDD01,SMD,0.51,0.51,True
+MDD01,interval,"0.18, 0.84","0.18, 0.84",True
+MDD01,metric_symbol,d,d,True
+MDD01,k,12,12,True
+MDD01,n_comparisons,17,17,True
+MDD01,N,2299,2299,True
+MDD01,name,Fluoxetine,Fluoxetine,True
+MDD01,FDA_mark,True,True,True
+MDD02,SMD,0.17,0.17,True
+MDD02,interval,"-0.54, 0.88","-0.54, 0.88",True
+MDD02,metric_symbol,d,d,True
+MDD02,k,2,2,True
+MDD02,n_comparisons,2,2,True
+MDD02,N,584,584,True
+MDD02,name,Escitalopram,Escitalopram,True
+MDD02,FDA_mark,True,True,True
+MDD03,SMD,0.27,0.27,True
+MDD03,interval,"0.21, 0.34","0.21, 0.34",True
+MDD03,metric_symbol,d,d,True
+MDD03,k,45,45,True
+MDD03,n_comparisons,55,55,True
+MDD03,N,9441,9441,True
+MDD03,name,Sertraline,Sertraline,True
+MDD03,FDA_mark,True,True,True
+MDD04,SMD,0.33,0.33,True
+MDD04,interval,"0.28, 0.39","0.28, 0.39",True
+MDD04,metric_symbol,d,d,True
+MDD04,k,50,50,True
+MDD04,n_comparisons,59,59,True
+MDD04,N,13288,13288,True
+MDD04,name,Venlafaxine,Venlafaxine,True
+MDD04,FDA_mark,True,True,True
+MDD05,SMD,0.25,0.25,True
+MDD05,interval,"0.16, 0.33","0.16, 0.33",True
+MDD05,metric_symbol,d,d,True
+MDD05,k,30,30,True
+MDD05,n_comparisons,37,37,True
+MDD05,N,7204,7204,True
+MDD05,name,Bupropion,Bupropion,True
+MDD05,FDA_mark,True,True,True
+MDD06,SMD,0.37,0.37,True
+MDD06,interval,"0.28, 0.45","0.28, 0.45",True
+MDD06,metric_symbol,d,d,True
+MDD06,k,28,28,True
+MDD06,n_comparisons,34,34,True
+MDD06,N,4430,4430,True
+MDD06,name,Mirtazapine,Mirtazapine,True
+MDD06,FDA_mark,True,True,True
+MDD07,SMD,0.48,0.48,True
+MDD07,interval,"0.41, 0.55","0.41, 0.55",True
+MDD07,metric_symbol,d,d,True
+MDD07,k,62,62,True
+MDD07,n_comparisons,72,72,True
+MDD07,N,8082,8082,True
+MDD07,name,Amitriptyline,Amitriptyline,True
+MDD07,FDA_mark,True,True,True
+MDD08,SMD,0.43,0.43,True
+MDD08,interval,"0.27, 0.59","0.27, 0.59",True
+MDD08,metric_symbol,g,g,True
+MDD08,k,57,57,True
+MDD08,n_comparisons,61,61,True
+MDD08,N,7077,7077,True
+MDD08,name,Behavioral Activation,Behavioral Activation,True
+MDD08,FDA_mark,False,False,True
+MDD09,SMD,0.47,0.47,True
+MDD09,interval,"0.35, 0.59","0.35, 0.59",True
+MDD09,metric_symbol,g,g,True
+MDD09,k,241,241,True
+MDD09,n_comparisons,271,271,True
+MDD09,N,25106,25106,True
+MDD09,name,Cognitive Behavioral Therapy,Cognitive Behavioral Therapy,True
+MDD09,FDA_mark,False,False,True
+MDD10,SMD,0.51,0.51,True
+MDD10,interval,"0.19, 0.84","0.19, 0.84",True
+MDD10,metric_symbol,g,g,True
+MDD10,k,18,18,True
+MDD10,n_comparisons,18,18,True
+MDD10,N,1658,1658,True
+MDD10,name,Cognitive Behavioral Therapy (Adjunct),Cognitive Behavioral Therapy (Adjunct),True
+MDD10,FDA_mark,False,False,True
+BD01,SMD,0.35,0.35,True
+BD01,interval,"0.222, 0.479","0.222, 0.479",True
+BD01,metric_symbol,g,g,True
+BD01,k,13,13,True
+BD01,n_comparisons,,,True
+BD01,N,2478,2478,True
+BD01,name,Lithium,Lithium,True
+BD01,FDA_mark,True,True,True
+BD02,SMD,0.216,0.216,True
+BD02,interval,"0.061, 0.371","0.061, 0.371",True
+BD02,metric_symbol,g,g,True
+BD02,k,10,10,True
+BD02,n_comparisons,,,True
+BD02,N,1870,1870,True
+BD02,name,Divalproex Sodium,Divalproex Sodium,True
+BD02,FDA_mark,True,True,True
+BD03,SMD,0.581,0.581,True
+BD03,interval,"0.318, 0.844","0.318, 0.844",True
+BD03,metric_symbol,g,g,True
+BD03,k,3,3,True
+BD03,n_comparisons,,,True
+BD03,N,495,495,True
+BD03,name,Carbamazepine,Carbamazepine,True
+BD03,FDA_mark,True,True,True
+BD07,SMD,0.359,0.359,True
+BD07,interval,"0.22, 0.497","0.22, 0.497",True
+BD07,metric_symbol,g,g,True
+BD07,k,7,7,True
+BD07,n_comparisons,,,True
+BD07,N,2505,2505,True
+BD07,name,Aripiprazole,Aripiprazole,True
+BD07,FDA_mark,True,True,True
+BD04,SMD,0.16,0.16,True
+BD04,interval,"0.03, 0.29","0.03, 0.29",True
+BD04,metric_symbol,g,g,True
+BD04,k,11,11,True
+BD04,n_comparisons,,,True
+BD04,N,2041,2041,True
+BD04,name,Lamotrigine,Lamotrigine,True
+BD04,FDA_mark,False,False,True
+BD05,SMD,0.35,0.35,True
+BD05,interval,"0.23, 0.47","0.23, 0.47",True
+BD05,metric_symbol,g,g,True
+BD05,k,7,7,True
+BD05,n_comparisons,,,True
+BD05,N,3599,3599,True
+BD05,name,Quetiapine,Quetiapine,True
+BD05,FDA_mark,True,True,True
+BD06,SMD,0.41,0.41,True
+BD06,interval,"0.19, 0.64","0.19, 0.64",True
+BD06,metric_symbol,g,g,True
+BD06,k,3,3,True
+BD06,n_comparisons,,,True
+BD06,N,1277,1277,True
+BD06,name,Olanzapine and Fluoxetine,Olanzapine and Fluoxetine,True
+BD06,FDA_mark,True,True,True
+BD08,SMD,0.29,0.29,True
+BD08,interval,"0.14, 0.45","0.14, 0.45",True
+BD08,metric_symbol,g,g,True
+BD08,k,4,4,True
+BD08,n_comparisons,,,True
+BD08,N,1734,1734,True
+BD08,name,Lurasidone,Lurasidone,True
+BD08,FDA_mark,True,True,True
+BD09,SMD,0.2,0.2,True
+BD09,interval,"0.01, 0.39","0.01, 0.39",True
+BD09,metric_symbol,g,g,True
+BD09,k,15,15,True
+BD09,n_comparisons,15,15,True
+BD09,N,1268,1268,True
+BD09,name,Cognitive Behavioral Therapy (Adjunct),Cognitive Behavioral Therapy (Adjunct),True
+BD09,FDA_mark,False,False,True
+BD10,SMD,3.5,3.5,True
+BD10,interval,"2.44, 4.57","2.44, 4.57",True
+BD10,metric_symbol,g,g,True
+BD10,k,12,12,True
+BD10,n_comparisons,12,12,True
+BD10,N,863,863,True
+BD10,name,Electroconvulsive Therapy (Adjunct),Electroconvulsive Therapy (Adjunct),True
+BD10,FDA_mark,False,False,True
+SAD01,SMD,0.45,0.45,True
+SAD01,interval,"0.25, 0.65","0.25, 0.65",True
+SAD01,metric_symbol,g,g,True
+SAD01,k,3,3,True
+SAD01,n_comparisons,,,True
+SAD01,N,1006,1006,True
+SAD01,name,Sertraline,Sertraline,True
+SAD01,FDA_mark,True,True,True
+SAD02,SMD,0.53,0.53,True
+SAD02,interval,"0.4, 0.65","0.4, 0.65",True
+SAD02,metric_symbol,g,g,True
+SAD02,k,12,12,True
+SAD02,n_comparisons,,,True
+SAD02,N,4038,4038,True
+SAD02,name,Paroxetine,Paroxetine,True
+SAD02,FDA_mark,True,True,True
+SAD03,SMD,0.49,0.49,True
+SAD03,interval,"0.32, 0.66","0.32, 0.66",True
+SAD03,metric_symbol,g,g,True
+SAD03,k,5,5,True
+SAD03,n_comparisons,,,True
+SAD03,N,1827,1827,True
+SAD03,name,Venlafaxine,Venlafaxine,True
+SAD03,FDA_mark,True,True,True
+SAD05,SMD,0.47,0.47,True
+SAD05,interval,"0.26, 0.68","0.26, 0.68",True
+SAD05,metric_symbol,g,g,True
+SAD05,k,5,5,True
+SAD05,n_comparisons,,,True
+SAD05,N,974,974,True
+SAD05,name,Fluvoxamine,Fluvoxamine,True
+SAD05,FDA_mark,False,False,True
+SAD06,SMD,0.6,0.6,True
+SAD06,interval,"0.25, 0.95","0.25, 0.95",True
+SAD06,metric_symbol,g,g,True
+SAD06,k,4,4,True
+SAD06,n_comparisons,,,True
+SAD06,N,202,202,True
+SAD06,name,Clonazepam,Clonazepam,True
+SAD06,FDA_mark,False,False,True
+SAD07,SMD,0.81,0.81,True
+SAD07,interval,"0.57, 1.05","0.57, 1.05",True
+SAD07,metric_symbol,g,g,True
+SAD07,k,5,5,True
+SAD07,n_comparisons,,,True
+SAD07,N,527,527,True
+SAD07,name,Phenelzine,Phenelzine,True
+SAD07,FDA_mark,False,False,True
+SAD04,SMD,1.19,1.19,True
+SAD04,interval,"0.81, 1.56","0.81, 1.56",True
+SAD04,metric_symbol,g,g,True
+SAD04,k,16,16,True
+SAD04,n_comparisons,,,True
+SAD04,N,1587,1587,True
+SAD04,name,Individual Cognitive Behavioral Therapy,Individual Cognitive Behavioral Therapy,True
+SAD04,FDA_mark,False,False,True
+SAD08,SMD,0.83,0.83,True
+SAD08,interval,"0.59, 1.07","0.59, 1.07",True
+SAD08,metric_symbol,g,g,True
+SAD08,k,9,9,True
+SAD08,n_comparisons,,,True
+SAD08,N,506,506,True
+SAD08,name,Exposure Therapy,Exposure Therapy,True
+SAD08,FDA_mark,False,False,True
+SAD09,SMD,0.92,0.92,True
+SAD09,interval,"0.51, 1.33","0.51, 1.33",True
+SAD09,metric_symbol,g,g,True
+SAD09,k,27,27,True
+SAD09,n_comparisons,,,True
+SAD09,N,2227,2227,True
+SAD09,name,Group Cognitive Behavioral Therapy,Group Cognitive Behavioral Therapy,True
+SAD09,FDA_mark,False,False,True
+SAD10,SMD,0.88,0.88,True
+SAD10,interval,"0.71, 1.04","0.71, 1.04",True
+SAD10,metric_symbol,g,g,True
+SAD10,k,13,13,True
+SAD10,n_comparisons,,,True
+SAD10,N,1334,1334,True
+SAD10,name,Internet-Delivered Cognitive Behavioral Therapy with Therapist Support,Internet-Delivered Cognitive Behavioral Therapy with Therapist Support,True
+SAD10,FDA_mark,False,False,True
+ED01,SMD,0.24,0.24,True
+ED01,interval,"0.08, 0.41","0.08, 0.41",True
+ED01,metric_symbol,g,g,True
+ED01,k,6,6,True
+ED01,n_comparisons,6,6,True
+ED01,N,853,853,True
+ED01,name,Fluoxetine,Fluoxetine,True
+ED01,FDA_mark,True,True,True
+ED04,SMD,0.88,0.88,True
+ED04,interval,"0.03, 1.73","0.03, 1.73",True
+ED04,metric_symbol,g,g,True
+ED04,k,2,2,True
+ED04,n_comparisons,2,2,True
+ED04,N,124,124,True
+ED04,name,Topiramate,Topiramate,True
+ED04,FDA_mark,False,False,True
+ED02,SMD,0.76,0.76,True
+ED02,interval,"0.53, 0.99","0.53, 0.99",True
+ED02,metric_symbol,g,g,True
+ED02,k,3,3,True
+ED02,n_comparisons,,,True
+ED02,N,849,849,True
+ED02,name,Lisdexamfetamine,Lisdexamfetamine,True
+ED02,FDA_mark,True,True,True
+ED03,SMD,0.42,0.42,True
+ED03,interval,"0.03, 0.81","0.03, 0.81",True
+ED03,metric_symbol,g,g,True
+ED03,k,2,2,True
+ED03,n_comparisons,2,2,True
+ED03,N,104,104,True
+ED03,name,Fluvoxamine,Fluvoxamine,True
+ED03,FDA_mark,False,False,True
+ED05,SMD,0.283,0.283,True
+ED05,interval,"0.051, 0.515","0.051, 0.515",True
+ED05,metric_symbol,g,g,True
+ED05,k,6,6,True
+ED05,n_comparisons,6,6,True
+ED05,N,284,284,True
+ED05,name,Olanzapine,Olanzapine,True
+ED05,FDA_mark,False,False,True
+ED07,SMD,0.88,0.88,True
+ED07,interval,"0.71, 1.04","0.71, 1.04",True
+ED07,metric_symbol,g,g,True
+ED07,k,36,36,True
+ED07,n_comparisons,44,44,True
+ED07,N,2809,2809,True
+ED07,name,Cognitive Behavioral Therapy,Cognitive Behavioral Therapy,True
+ED07,FDA_mark,False,False,True
+ED09,SMD,0.51,0.51,True
+ED09,interval,"0.17, 0.84","0.17, 0.84",True
+ED09,metric_symbol,g,g,True
+ED09,k,7,7,True
+ED09,n_comparisons,,,True
+ED09,N,358,358,True
+ED09,name,Guided Self-help Cognitive Behavioral Therapy,Guided Self-help Cognitive Behavioral Therapy,True
+ED09,FDA_mark,False,False,True
+ED10,SMD,0.08,0.08,True
+ED10,interval,"-0.07, 0.22","-0.07, 0.22",True
+ED10,metric_symbol,g,g,True
+ED10,k,10,10,True
+ED10,n_comparisons,10,10,True
+ED10,N,833,833,True
+ED10,name,Interpersonal Therapy,Interpersonal Therapy,True
+ED10,FDA_mark,False,False,True
+ED08,SMD,-0.03,-0.03,True
+ED08,interval,"-0.54, 0.48","-0.54, 0.48",True
+ED08,metric_symbol,g,g,True
+ED08,k,1,1,True
+ED08,n_comparisons,1,1,True
+ED08,N,59,59,True
+ED08,name,Family Therapy,Family Therapy,True
+ED08,FDA_mark,False,False,True
+ED06,SMD,1.06,1.06,True
+ED06,interval,"0.84, 1.29","0.84, 1.29",True
+ED06,metric_symbol,g,g,True
+ED06,k,15,15,True
+ED06,n_comparisons,19,19,True
+ED06,N,948,948,True
+ED06,name,Enhanced Cognitive Behavioral Therapy,Enhanced Cognitive Behavioral Therapy,True
+ED06,FDA_mark,False,False,True
+SCZ01,SMD,0.55,0.55,True
+SCZ01,interval,"0.48, 0.62","0.48, 0.62",True
+SCZ01,metric_symbol,g,g,True
+SCZ01,k,,,True
+SCZ01,n_comparisons,,,True
+SCZ01,N,,,True
+SCZ01,name,Risperidone,Risperidone,True
+SCZ01,FDA_mark,True,True,True
+SCZ02,SMD,0.56,0.56,True
+SCZ02,interval,"0.5, 0.62","0.5, 0.62",True
+SCZ02,metric_symbol,g,g,True
+SCZ02,k,,,True
+SCZ02,n_comparisons,,,True
+SCZ02,N,,,True
+SCZ02,name,Olanzapine,Olanzapine,True
+SCZ02,FDA_mark,True,True,True
+SCZ03,SMD,0.42,0.42,True
+SCZ03,interval,"0.33, 0.5","0.33, 0.5",True
+SCZ03,metric_symbol,g,g,True
+SCZ03,k,,,True
+SCZ03,n_comparisons,,,True
+SCZ03,N,,,True
+SCZ03,name,Quetiapine,Quetiapine,True
+SCZ03,FDA_mark,True,True,True
+SCZ04,SMD,0.41,0.41,True
+SCZ04,interval,"0.32, 0.5","0.32, 0.5",True
+SCZ04,metric_symbol,g,g,True
+SCZ04,k,,,True
+SCZ04,n_comparisons,,,True
+SCZ04,N,,,True
+SCZ04,name,Aripiprazole,Aripiprazole,True
+SCZ04,FDA_mark,True,True,True
+SCZ05,SMD,0.49,0.49,True
+SCZ05,interval,"0.38, 0.59","0.38, 0.59",True
+SCZ05,metric_symbol,g,g,True
+SCZ05,k,,,True
+SCZ05,n_comparisons,,,True
+SCZ05,N,,,True
+SCZ05,name,Paliperidone,Paliperidone,True
+SCZ05,FDA_mark,True,True,True
+SCZ06,SMD,0.47,0.47,True
+SCZ06,interval,"0.41, 0.53","0.41, 0.53",True
+SCZ06,metric_symbol,g,g,True
+SCZ06,k,,,True
+SCZ06,n_comparisons,,,True
+SCZ06,N,,,True
+SCZ06,name,Haloperidol,Haloperidol,True
+SCZ06,FDA_mark,True,True,True
+SCZ07,SMD,0.89,0.89,True
+SCZ07,interval,"0.71, 1.08","0.71, 1.08",True
+SCZ07,metric_symbol,g,g,True
+SCZ07,k,,,True
+SCZ07,n_comparisons,,,True
+SCZ07,N,,,True
+SCZ07,name,Clozapine,Clozapine,True
+SCZ07,FDA_mark,True,True,True
+SCZ10,SMD,0.56,0.56,True
+SCZ10,interval,"0.4, 0.72","0.4, 0.72",True
+SCZ10,metric_symbol,g,g,True
+SCZ10,k,3,3,True
+SCZ10,n_comparisons,3,3,True
+SCZ10,N,690,690,True
+SCZ10,name,Xanomeline-Trospium,Xanomeline-Trospium,True
+SCZ10,FDA_mark,True,True,True
+SCZ08,SMD,0.3,0.3,True
+SCZ08,interval,"0.14, 0.45","0.14, 0.45",True
+SCZ08,metric_symbol,g,g,True
+SCZ08,k,40,40,True
+SCZ08,n_comparisons,,,True
+SCZ08,N,,,True
+SCZ08,name,Cognitive Behavioral Therapy (Adjunct),Cognitive Behavioral Therapy (Adjunct),True
+SCZ08,FDA_mark,False,False,True
+SCZ09,SMD,0.52,0.52,True
+SCZ09,interval,"0.31, 0.73","0.31, 0.73",True
+SCZ09,metric_symbol,d,d,True
+SCZ09,k,7,7,True
+SCZ09,n_comparisons,,,True
+SCZ09,N,371,371,True
+SCZ09,name,Social Skills Training (Adjunct),Social Skills Training (Adjunct),True
+SCZ09,FDA_mark,False,False,True

@@ -1,0 +1,98 @@
+kind,id,exists,title
+pmid,21114344,1,Motivational interviewing for smoking cessation: a meta-analytic review.
+pmid,21851976,1,Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis.
+pmid,23075288,1,Meta-analysis of naltrexone and acamprosate for treating alcohol use disorders: when are these medications most helpful?
+pmid,23810019,1,Comparative efficacy and tolerability of 15 antipsychotic drugs in schizophrenia: a multiple-treatments meta-analysis.
+pmid,24334214,1,Differential efficacy of cognitive-behavioral therapy and pharmacological treatments for pediatric obsessive-compulsive disorder: a meta-analysis.
+pmid,24338345,1,Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults.
+pmid,24520330,1,Disulfiram efficacy in the treatment of alcohol dependence: a meta-analysis.
+pmid,26361000,1,Psychological and pharmacological interventions for social anxiety disorder in adults: a systematic review and network meta-analysis.
+pmid,27140827,1,Alpha₂-adrenergic agonists for the management of opioid withdrawal.
+pmid,29159857,1,Methylphenidate for children and adolescents with autism spectrum disorder.
+pmid,29477251,1,Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis.
+pmid,29543325,1,Pharmacological interventions for benzodiazepine discontinuation in chronic benzodiazepine users.
+pmid,29566425,1,Cognitive-behavioural interventions for attention deficit hyperactivity disorder (ADHD) in adults.
+pmid,29620793,1,Antidepressants versus placebo for panic disorder in adults.
+pmid,30097390,1,"Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis."
+pmid,31057432,1,A Meta-Analysis of the Efficacy of Case Management for Substance Use Disorders: A Recovery Perspective.
+pmid,31303314,1,Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis.
+pmid,31447707,1,The Effectiveness of Selective Serotonin Reuptake Inhibitors for Treatment of Obsessive-Compulsive Disorder in Adolescents and Children: A Systematic Review and Meta-Analysis.
+pmid,31846068,1,Pharmacological interventions for treatment-resistant depression in adults.
+pmid,32284821,1,Psychological therapies for post-traumatic stress disorder in adults: systematic review and meta-analysis.
+pmid,32359229,1,"Treatments for internet addiction, sex addiction and compulsive buying: A meta-analysis."
+pmid,33048571,1,Effectiveness of contingency management for smoking cessation in substance users: A systematic review and meta-analysis.
+pmid,34062288,1,Pharmacotherapies for cannabis use disorder: A systematic review and network meta-analysis.
+pmid,34642461,1,Pharmacological treatment for bipolar mania: a systematic review and network meta-analysis of double-blind randomized controlled trials.
+pmid,35088687,1,Psychotherapies for borderline personality disorder: a focused systematic review and meta-analysis.
+pmid,36323055,1,The relative efficacy and efficiency of single- and multi-session exposure therapies for specific phobia: A meta-analysis.
+pmid,36375174,1,Pharmacological interventions for people with borderline personality disorder.
+pmid,36934999,1,Clinical outcomes of recommended active pharmacotherapy agents from NICE guideline for post-traumatic stress disorder: Network meta-analysis.
+pmid,37402124,1,The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis.
+pmid,37562154,1,Pharmacotherapy compared to placebo for people with Bulimia Nervosa: A systematic review and meta-analysis.
+pmid,37595997,1,Comparative efficacy and tolerability of pharmacological interventions for acute bipolar depression in adults: a systematic review and network meta-analysis.
+pmid,37851421,1,Psychotherapies for Generalized Anxiety Disorder in Adults: A Systematic Review and Network Meta-Analysis of Randomized Clinical Trials.
+pmid,37880829,1,Prescription psychostimulants for the treatment of amphetamine-type stimulant use disorder: A systematic review and meta-analysis of randomized placebo-controlled trials.
+pmid,37966874,1,Mohs Surgery Price Transparency and Variability at Academic Hospitals After the Implementation of the Federal Price Transparency Final Rule.
+pmid,38084075,1,Efficacy of Cognitive Behavioral Therapy Combined with Pharmacotherapy Versus Pharmacotherapy Alone in Adult ADHD: A Systematic Review and Meta-Analysis.
+pmid,38180268,1,Disulfiram for the treatment of cocaine dependence.
+pmid,38642437,1,Antidepressants compared to placebo for people with binge eating disorder: A systematic review and meta-analysis.
+pmid,38970900,1,Psychotherapies for prolonged grief disorder in adults: A systematic review and network meta-analysis.
+pmid,39004333,1,Effectiveness of pharmacological interventions for managing ADHD symptoms in individuals with autism spectrum disorder: A systematic review and meta-analysis.
+pmid,39033427,1,Efficacy and Safety of Modafinil for Treatment of Amphetamine-Type Stimulant Use Disorder: A Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Trials: Efficacité et innocuité du modafinil pour le traitement des troubles liés à l'usage de stimulants de type amphétamine : revue systématique et méta-analyse d'essais randomisés contrôlés par placebo.
+pmid,40758708,1,Treatments for Prolonged Grief Disorder: A Systematic Review and Network Meta-Analysis.
+pmid,42974078,1,Multidimensional Family Therapy (MDFT) for Young People in Treatment for Non-opioid Drug Abuse: An Updated Systematic Review.
+pmid,7795913,1,Efficacy of drug treatment in obsessive-compulsive disorder. A meta-analytic review.
+doi,10.1001/jamapsychiatry.2023.3971,1,Psychotherapies for Generalized Anxiety Disorder in Adults
+doi,10.1002/14651858.cd002024.pub5,1,Alpha<sub>2</sub>-adrenergic agonists for the management of opioid withdrawal
+doi,10.1002/14651858.cd003388.pub4,1,Psychological therapies for chronic post-traumatic stress disorder (PTSD) in adults
+doi,10.1002/14651858.cd007024.pub3,1,Disulfiram for the treatment of cocaine dependence
+doi,10.1002/14651858.cd010557.pub2,1,Pharmacological interventions for treatment-resistant depression in adults
+doi,10.1002/14651858.cd010676.pub2,1,Antidepressants versus placebo for panic disorder in adults
+doi,10.1002/14651858.cd010840.pub2,1,Cognitive-behavioural interventions for attention deficit hyperactivity disorder (ADHD) in adults
+doi,10.1002/14651858.cd011144.pub2,1,Methylphenidate for children and adolescents with autism spectrum disorder
+doi,10.1002/14651858.cd011481.pub2,1,Pharmacological interventions for benzodiazepine discontinuation in chronic benzodiazepine users
+doi,10.1002/14651858.cd012956.pub2,1,Pharmacological interventions for people with borderline personality disorder
+doi,10.1007/s40429-023-00471-w,1,Effects of Psychological or Exercise Interventions on Problematic Mobile Phone Use: a Systematic Review and Meta-analysis
+doi,10.1007/s40429-025-00644-9,1,Can Pharmacological Interventions Have Therapeutic Effects on Internet Gaming Disorder: A Systemic Review and Meta-analysis
+doi,10.1016/j.ajp.2024.104133,1,Psychotherapies for prolonged grief disorder in adults: A systematic review and network meta-analysis
+doi,10.1016/j.brat.2014.04.006,1,Maximizing exposure therapy: An inhibitory learning approach
+doi,10.1016/j.brat.2015.12.009,1,Symptom exacerbations in trauma-focused treatments: Associations with treatment outcome and non-completion
+doi,10.1016/j.brat.2022.104203,1,The relative efficacy and efficiency of single- and multi-session exposure therapies for specific phobia: A meta-analysis
+doi,10.1016/j.drugpo.2021.103295,1,Pharmacotherapies for cannabis use disorder: A systematic review and network meta-analysis
+doi,10.1016/j.euroneuro.2024.03.006,1,Antidepressants compared to placebo for people with binge eating disorder: A systematic review and meta-analysis
+doi,10.1016/j.invent.2014.02.002,1,Side effects in Internet-based interventions for Social Anxiety Disorder
+doi,10.1016/j.janxdis.2013.10.007,1,Differential efficacy of cognitive-behavioral therapy and pharmacological treatments for pediatric obsessive–compulsive disorder: A meta-analysis
+doi,10.1016/j.pnpbp.2023.110754,1,Clinical outcomes of recommended active pharmacotherapy agents from NICE guideline for post-traumatic stress disorder: Network meta-analysis
+doi,10.1016/j.pnpbp.2024.111089,1,Effectiveness of pharmacological interventions for managing ADHD symptoms in individuals with autism spectrum disorder: A systematic review and meta-analysis
+doi,10.1016/j.psychres.2023.115357,1,Pharmacotherapy compared to placebo for people with Bulimia Nervosa: A systematic review and meta-analysis
+doi,10.1016/s0140-6736(11)60873-8,1,Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis
+doi,10.1016/s0140-6736(13)60733-3,1,Comparative efficacy and tolerability of 15 antipsychotic drugs in schizophrenia: a multiple-treatments meta-analysis
+doi,10.1016/s0140-6736(17)32802-7,1,Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis
+doi,10.1016/s0140-6736(19)31135-3,1,Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis
+doi,10.1016/s2215-0366(14)70329-3,1,Psychological and pharmacological interventions for social anxiety disorder in adults: a systematic review and network meta-analysis
+doi,10.1016/s2215-0366(18)30269-4,1,"Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis"
+doi,10.1016/s2215-0366(23)00199-2,1,Comparative efficacy and tolerability of pharmacological interventions for acute bipolar depression in adults: a systematic review and network meta-analysis
+doi,10.1037/a0021498,1,Motivational interviewing for smoking cessation: A meta-analytic review.
+doi,10.1037/ccp0000611,1,Effectiveness of contingency management for smoking cessation in substance users: A systematic review and meta-analysis.
+doi,10.1038/s41380-021-01334-4,1,Pharmacological treatment for bipolar mania: a systematic review and network meta-analysis of double-blind randomized controlled trials
+doi,10.1080/08039488.2023.2228304,1,The efficacy of schema therapy for personality disorders: a systematic review and meta-analysis
+doi,10.1080/15299732.2011.537247,1,"Guidelines for Treating Dissociative Identity Disorder in Adults, Third Revision"
+doi,10.1080/20008198.2020.1729633,1,Psychological therapies for post-traumatic stress disorder in adults: systematic review and meta-analysis
+doi,10.1097/adm.0000000000001299,1,The ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder
+doi,10.1111/acps.13225,1,Adverse events in meditation practices and meditation‐based therapies: a systematic review
+doi,10.1111/add.16347,1,Prescription psychostimulants for the treatment of amphetamine‐type stimulant use disorder: A systematic review and meta‐analysis of randomized placebo‐controlled trials
+doi,10.1111/j.1360-0443.2012.04054.x,1,Meta‐analysis of naltrexone and acamprosate for treating alcohol use disorders: when are these medications most helpful?
+doi,10.1177/00302228251364716,1,Treatments for Prolonged Grief Disorder: A Systematic Review and Network Meta-Analysis
+doi,10.1177/07067437241262967,1,Efficacy and Safety of Modafinil for Treatment of Amphetamine-Type Stimulant Use Disorder: A Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Trials: Efficacité et innocuité du modafinil pour le traitement des troubles liés à l'usage de stimulants de type amphétamine : revue systématique et méta-analyse d'essais randomisés contrôlés par placebo
+doi,10.1177/10870547231214969,1,Efficacy of Cognitive Behavioral Therapy Combined with Pharmacotherapy Versus Pharmacotherapy Alone in Adult ADHD: A Systematic Review and Meta-Analysis
+doi,10.1177/18911803261488804,1,Multidimensional Family Therapy (MDFT) for Young People in Treatment for Non-opioid Drug Abuse: An Updated Systematic Review
+doi,10.1186/s40359-021-00658-8,1,Cognitive behavioural therapy for anxiety in children and young people on the autism spectrum: a systematic review and meta-analysis
+doi,10.1192/bjo.2020.17,1,"Cognitive side-effects of electroconvulsive therapy: what are they, how to monitor them and what to tell patients"
+doi,10.1192/bjp.166.4.424,1,Efficacy of Drug Treatment in Obsessive–Compulsive Disorder: a Meta-Analytic Review
+doi,10.1192/bjp.2021.204,1,Psychotherapies for borderline personality disorder: a focused systematic review and meta-analysis
+doi,10.1371/journal.pone.0087366,1,Disulfiram Efficacy in the Treatment of Alcohol Dependence: A Meta-Analysis
+doi,10.1556/2006.2020.00005,1,"Treatments for internet addiction, sex addiction and compulsive buying: A meta-analysis"
+doi,10.1556/2006.2022.00061,1,Treatments and interventions for compulsive sexual behavior disorder with a focus on problematic pornography use: A preregistered systematic review
+doi,10.3389/fpsyt.2019.00186,1,A Meta-Analysis of the Efficacy of Case Management for Substance Use Disorders: A Recovery Perspective
+doi,10.3389/fpsyt.2019.00523,1,The Effectiveness of Selective Serotonin Reuptake Inhibitors for Treatment of Obsessive-Compulsive Disorder in Adolescents and Children: A Systematic Review and Meta-Analysis
+doi,10.4073/csr.2015.8,1,Multidimensional Family Therapy (MDFT) for Young People in Treatment for Non-opioid Drug Abuse: A Systematic Review
