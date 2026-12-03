@@ -103,7 +103,7 @@ FIGURES = [
          {"ids": ["MDD08", "MDD09"], "pop": "adults (≥18)",
           "out": "Depressive symptoms, endpoint (or change)",
           "check": {"Effect_Size_Outcome": ["depressi", "endpoint"], "Effect_Size_Population": ["adult"]}},
-         {"ids": ["MDD10"], "pop": "adults, CBT added to usual care",
+         {"ids": ["MDD10"], "pop": "adults, CBT added to antidepressants",
           "out": "Depressive symptoms, endpoint (or change)",
           "check": {"Effect_Size_Outcome": ["depressi", "endpoint"]}},
      ]},
